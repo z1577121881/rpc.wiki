@@ -1,1 +1,4 @@
-image::docs/image1.png[image1]
+### 图片
+
+image::blob/master/docs/image1.png[image1]
+image::blob/master/docs/image2.png[image1]
